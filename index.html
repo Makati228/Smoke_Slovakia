@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Связь с менеджером</title>
+<link href="2026-02-09 21.39.45.png" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    min-height: 105vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* фон из локальной картинки в той же папке */
+    background: 
+      linear-gradient(135deg,  rgba(0, 0, 0, 0.6)),
+      url('2026-02-09 21.39.45.png') no-repeat center center fixed;
+    background-size: cover;
+  }
+
+  .container {
+    width: 90%;
+    max-width: 450px;
+    padding: 40px 30px;
+    background: rgba(0,0,0,0.35);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    backdrop-filter: blur(6px);
+    animation: fadeIn 1s ease forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    font-weight: 800;
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  }
+
+  p {
+    opacity: 0.9;
+    margin-bottom: 30px;
+    font-size: 15px;
+    line-height: 1.5;
+    text-shadow: 0 1px 4px rgb(0, 0, 0);
+  }
+
+  .btn {
+    display: block;
+    text-decoration: none;
+    background: #fff;
+    color: #9b1010b0;
+    padding: 16px;
+    margin: 14px 0;
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  }
+
+  .btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    background: #f0f0f0;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    text-shadow: 0 0 6px rgb(252, 57, 57);
+  }
+
+  .special-offer {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.08);
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.4;
+    backdrop-filter: blur(3px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+
+  .special-offer:hover {
+    transform: translateY(-3px);
+    background: rgba(255,255,255,0.12);
+  }
+
+  footer {
+    margin-top: 25px;
+    font-size: 12px;
+    opacity: 0.7;
+  }
+
+  @media (max-width: 500px) {
+    .container { padding: 30px 20px; }
+    h1 { font-size: 24px; }
+    .btn { font-size: 14px; padding: 14px; }
+    .special-offer { font-size: 13px; padding: 16px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Связь с менеджерами</h1>
+    <p>Выберите, кому написать в Telegram</p>
+
+    <a class="btn" href="https://t.me/ManagerBratislava" target="_blank">💬 𝑀𝑎𝑛𝑎𝑔𝑒𝑟 𝐵𝑟𝑎𝑡𝑖𝑠𝑙𝑎𝑣𝑎 </a>
+    <a class="btn" href="https://t.me/ManagerZilina" target="_blank">💬 𝑀𝑎𝑛𝑎𝑔𝑒𝑟 𝑍𝑖𝑙𝑖𝑛𝑎</a>
+    <a class="btn" href="https://t.me/ManagerKosice" target="_blank">💬 𝑀𝑎𝑛𝑎𝑔𝑒𝑟 𝐾𝑜𝑠𝑖𝑐𝑒</a>
+
+    <div class="special-offer">
+      ⚡ Специальное предложение, напиши менеджеру первым и получи быстрый ответ!
+    </div>
+    <footer>© Smoke Slovakia 🇸🇰</footer>
+  </div>
+</body>
+</html>
